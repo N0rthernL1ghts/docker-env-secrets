@@ -6,7 +6,7 @@ COPY --from=docker-env-secrets:integration-test ["/", "/"]
 
 
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN set -eux \
     && apk add --no-cache bash
