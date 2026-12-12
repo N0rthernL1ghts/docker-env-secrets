@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS rootfs
+FROM alpine:3.25 AS rootfs
 
 COPY --chmod=0755 ["./verify.sh", "/build-rootfs/verify.sh"]
 COPY --from=docker-env-secrets:integration-test ["/", "/build-rootfs/"]
@@ -8,7 +8,7 @@ RUN set -eux \
 
 
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN set -eux \
     && apk add --no-cache bash
